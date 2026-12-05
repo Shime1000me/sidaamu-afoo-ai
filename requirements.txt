@@ -1,0 +1,11 @@
+transformers
+torch
+torchaudio
+librosa
+scipy
+gradio
+pyTelegramBotAPI
+requests
+pydub
+ffmpeg-python
+huggingface_hub
