@@ -10,9 +10,9 @@ This repository contains the code for the live Telegram bots deployed on Hugging
     *   Models: `facebook/nllb-200-distilled-600M` + `Anley-dev` LoRA adapter, optimized with CTranslate2 INT8.
 
 ## Evaluation
-The `eval/` directory contains the 26-sentence formal set and the conversational set used to measure the domain bias reported in the paper (BLEU 16.13 on formal text vs. 2.43 on conversational text). 
+The `eval/` directory contains the 26-sentence formal set and the 300-sentence conversational set used to measure the domain bias reported in the paper. 
 
-The conversational set was reduced from 300 to 284 sentences after removing duplicates and empty lines during the evaluation pipeline. It also contains `evaluate.py`, the script used to run the ablation study (FP32 vs INT8) and measure CPU latency and RAM usage.
+It also contains `evaluate.py`, the script used to run the ablation study (FP32 vs INT8) on CPU, measuring the latency and RAM trade-offs between the models.
 
 ## Licensing
 *   **Wrapper code (this repo):** MIT License.
