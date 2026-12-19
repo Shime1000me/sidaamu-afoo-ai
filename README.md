@@ -1,6 +1,10 @@
 # Sidaamu Afoo AI
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25421657.svg)](https://doi.org/10.5281/zenodo.25421657)
+
 An open-source, zero-cost AI ecosystem for Sidaamu Afoo, a Cushitic language spoken by approximately 10 million people in Ethiopia. 
+
+**Published Preprint:** [Sidaamu Afoo AI: A Zero-Cost, Efficient Translation Deployment for a Low-Resource Cushitic Language](https://doi.org/10.5281/zenodo.25421657) (Zenodo, v1, December 2026)
 
 This repository contains the code for the live Telegram bots deployed on Hugging Face Spaces:
 
@@ -14,6 +18,16 @@ The `eval/` directory contains the 26-sentence formal set and the 300-sentence c
 
 It also contains `evaluate.py`, the script used to run the ablation study (FP32 vs INT8) on CPU, measuring the latency and RAM trade-offs between the models.
 
-## Licensing
-*   **Wrapper code (this repo):** MIT License.
-*   **Model weights:** The underlying NLLB-200 and MMS weights are licensed under **CC-BY-NC-4.0**. They may not be used for commercial purposes.
+## Citation
+If you use this work, please cite:
+
+```bibtex
+@misc{hatiso2026sidaamu,
+  author       = {Hatiso, Shimelis},
+  title        = {Sidaamu Afoo AI: A Zero-Cost, Efficient Translation Deployment for a Low-Resource Cushitic Language},
+  year         = {2026},
+  publisher    = {Zenodo},
+  version      = {v1},
+  doi          = {10.5281/zenodo.25421657},
+  url          = {https://doi.org/10.5281/zenodo.25421657}
+}
